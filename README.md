@@ -7,8 +7,9 @@
 MCA graduate building hands-on skills in **AWS, Azure and GCP**, infrastructure as code, CI/CD and observability. Aspiring **DevOps / Cloud / SRE** engineer.
 
 <div align="center">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojkumarsahoo-dev) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-seven-sigma-umch39e645.vercel.app/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarsahoomanoj078@gmail.com) [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kumarsahoomanoj078) [![Naukri](https://img.shields.io/badge/Naukri-275DF5?style=for-the-badge)](https://www.naukri.com/mnjuser/homepage) ![Profile views](https://komarev.com/ghpvc/?username=manojkumarsahoo-dev&label=PROFILE+VIEWS&style=for-the-badge&color=0e75b6)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojkumarsahoo-dev) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-seven-sigma-umch39e645.vercel.app/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumarsahoomanoj078@gmail.com) [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kumarsahoomanoj078) ![Profile views](https://komarev.com/ghpvc/?username=manojkumarsahoo-dev&label=PROFILE+VIEWS&style=for-the-badge&color=0e75b6)
 </div>
 
 ---
